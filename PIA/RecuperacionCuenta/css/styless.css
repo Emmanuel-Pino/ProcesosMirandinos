@@ -1,0 +1,118 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body {
+    font-family: "League Spartan", sans-serif;
+    background-color: #0C403B; 
+    margin: 0;
+    padding: 0;
+}
+@media screen and (max-width: 480px){
+    
+}
+.container-fluid {
+    background-color: #0C403B;
+    padding: 20px;
+}
+
+.navbar-brand.regresar {
+    text-align: center;
+    width: 94px;
+    font-family: "League Spartan", sans-serif;
+    color: white;
+    background-color: rgb(10, 110, 102);
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar-brand.regresar:hover {
+    
+    color: #C3E8D6;
+}
+
+.form-container {
+    margin-bottom: 300px;
+    background-color: #319874; 
+    padding: 20px;
+    width: 400px;
+    margin: 50px auto;
+    box-shadow: 25px 20px 6px rgba(0, 0, 0, 0.1);
+}
+
+h4.titulo {
+    font-weight: bold;
+    color: white;
+    font-size: 17px;
+    font-family: "League Spartan", sans-serif;
+}
+
+hr {
+    border: 1px solid #C3E8D6; 
+}
+
+.controls {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    margin: auto;
+    width: 100%;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 16px;
+    color: #FFFFFF;
+    border: 1px solid rgb(8, 95, 66);
+    background-color: transparent;
+}
+
+.controls:focus {
+    border-color: #FFFFFF;
+    outline: none;
+}
+
+.botonsreg {
+    display: block;
+    margin: 20px auto; 
+    font-family: "League Spartan", sans-serif;
+    background-color: rgb(10, 110, 102);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 11px;
+    cursor: pointer;
+    padding: 10px 20px;
+}
+
+
+.botonsreg:hover {
+    background-color: #083B36;
+}
+
+.center {
+    text-align: center;
+}
+::placeholder{
+    color: #FFFFFF;
+    font-family: "League Spartan", sans-serif;
+    font-size: 15px;
+    
+}
+.subtitulo{
+    margin-bottom: 20px;
+    color: white;
+    font-size: 14px;
+    font-family: "League Spartan", sans-serif;
+}
+
+.ya{
+    /* background-color: rgb(10, 110, 102); */
+    margin-bottom: 300px;
+    background-color: #319874; 
+    padding: 20px;
+    width: 400px;
+    margin: 50px auto;
+    box-shadow: 25px 20px 6px rgba(0, 0, 0, 0.1);
+
+}

@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  /*box-sizing: border-box;*/
+  font-family: "League Spartan", sans-serif; /* Cambiado a League Spartan */
+  /*background-image: linear-gradient(rgb(5, 114, 87), rgb(3, 54, 41));*/
+}
+
+body {
+  background-color: rgb(21, 71, 55);
+}
+
+body h1 {
+  text-align: center;
+  right: 4%;
+}
+
+h1 {
+  margin-top: 70px;
+  margin-left: 17%;
+  color: #ffffff;
+}
+
+h1 {
+  display: inline-block;
+  position: relative;
+}
+
+h1::before,
+h1::after {
+  color: #ffffff;
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 3px;
+  background-color: currentColor;
+  top: 0.6em;
+  transform: scale(0);
+  transition: 0.2s ease-in;
+}
+
+h1:hover::before,
+h1:hover::after {
+  transform: scale(1);
+}
+
+h1::before {
+  left: -140px;
+}
+
+h1::after {
+  right: -140px;
+}
+
+form {
+  margin: 50px auto;
+  background-color: rgb(37, 146, 110);
+  width: 600px;
+  padding: 2.5rem;
+  border-radius: 7px;
+}
+
+.forms-groups {
+  display: flex;
+  flex-direction: column;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+input[type="text"] {
+  margin: 15px 0;
+  font-size: 16px;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  color: #2E4053;
+  font-family: "League Spartan", sans-serif; /* Se mantiene para asegurar consistencia */
+}
+
+input[type="text"],
+input[type="date"] { 
+    margin: 15px 0;
+    font-size: 16px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    color: #2E4053;
+}
+
+
+
+.menu-vertical {
+  list-style: none;
+}
+
+input[type="checkbox"] {
+  margin-right: 10px; /* Ajusta el valor según el espacio que desees */
+}
+
+.ov-btn-slide-bottom {
+  border-radius: 3px;
+  margin: 20px auto;
+  text-decoration: none;
+  background: #d9f2e6;
+  color: #026e4e;
+  border: 2px solid #015744;
+  padding: 16px 20px;
+  width: 100%;
+  max-width: 300px;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  font-weight: bold;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  display: flex;
+  justify-content: center; /* Alineación horizontal */
+  align-items: center; /* Alineación vertical */
+  box-sizing: border-box; /* Asegura que el padding no desplace el contenido */
+}
+
+
+
+.ov-btn-slide-bottom input{
+  text-align: center;
+}
+
+.ov-btn-slide-bottom:hover {
+  background-color: #087e78; 
+  color: #ffffff; 
+}
+
+.ov-btn-slide-bottom::after {
+  background: #048378; 
+  position: absolute;
+  z-index: -1;
+  padding: 16px 20px;
+  display: block;
+  left: 0;
+  right: 0;
+  top: 100%;
+  bottom: -100%;
+  transition: all 0.3s ease; /* Transición suave */
+}
+
+.ov-btn-slide-bottom:hover::after {
+  top: 0; 
+  bottom: 0; 
+  }
+
